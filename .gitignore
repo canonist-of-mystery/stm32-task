@@ -1,0 +1,16 @@
+# Compiled files
+*.o
+*.hex
+*.elf
+*.axf
+*.bin
+
+# Build directories
+build/
+Debug/
+Release/
+
+# IDE files
+*.uvprojx
+*.uvoptx
+.vscode/
